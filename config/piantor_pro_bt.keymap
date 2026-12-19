@@ -106,15 +106,15 @@
         game_layer {
             display-name = "GAME";
             // --------------------------------------------------------------------------------
-            // |      |     |  X  |     |     |     |     |      |     |     |     |      |
-            // |      |  C  |  V  |  W  |     |     |     |      |  K  |  L  |     |      |
-            // |      |     |  A  |  S  |  D  |     |     |      |     |     |  /  |      |
-            //                    |     |     |     |     |      |     |
+            // |      |  A  |     |     |     |     |     |      |     |     |     |      |
+            // |      |  Q  |  S  |  D  |     |     |     |      |  K  |  L  |     |      |
+            // |      |     |     |     |     |     |     |      |     |     |  /  |      |
+            //                    | SPC |     | CTRL|     |      |     |
             bindings = <
-                &trans    &trans &kp X &trans &trans &trans &trans &trans &trans &trans &trans &trans
-                &trans    &kp C  &kp V &kp W  &trans &trans &trans &trans &kp K  &kp L  &trans &trans
-                &trans    &trans &kp A &kp S  &kp D  &trans &trans &trans &trans &trans &kp FSLH &trans
-                               &trans &trans &trans &trans &trans &trans
+                &trans    &kp A  &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans
+                &trans    &kp Q  &kp S  &kp D  &trans &trans &trans &trans &kp K  &kp L  &trans &trans
+                &trans    &trans &trans &trans &trans &trans &trans &trans &trans &trans &kp FSLH &trans
+                               &kp SPACE &trans &kp LCTRL &trans &trans &trans
             >;
         };
 
